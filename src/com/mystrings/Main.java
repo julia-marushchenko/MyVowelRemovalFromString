@@ -13,7 +13,7 @@ public class Main {
     public static void main(String[] args) {
 
         // Creating a String object.
-        String myString = "I am a String.";
+        String myString = "I am a String";
 
         // Calling method removeVowels().
         removeVowels(myString);
